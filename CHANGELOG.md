@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.7] - 2026-12-01
+
+### 🐛 Bug Fixes
+
+- 🐛 remove redundant --remote flag from gh repo fork command
+
+### ⚙️ Miscellaneous Tasks
+
+- Yarn audit --fix
+- Remove .env file and update .gitignore to include it
+- @dotenvx/dotenvx@2.38.2
+
 ## [1.0.6] - 2025-08-21
 
 ### 🐛 Bug Fixes
