@@ -236,7 +236,7 @@ if [ "${NEW_OR_EXISTING}" == "new" ]; then
 # elseif forking a github repo
 elif [ "${NEW_OR_EXISTING}" == "existing" ]; then
   echo "---- Forking ${EXISTING_REPO_TO_FORK} and cloning to ${NEW_FOLDER_NAME} ... ----"
-  gh repo fork ${EXISTING_REPO_TO_FORK} --remote --clone ${NEW_FOLDER_NAME}
+  gh repo fork ${EXISTING_REPO_TO_FORK} --clone ${NEW_FOLDER_NAME}
   command cd ${NEW_FOLDER_NAME}
 
   if [ -f "package.json" ]; then
